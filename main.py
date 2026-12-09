@@ -37,3 +37,4 @@ def validate_entry():
 if __name__ == "__main__":
     validate_entry()
     print(ENTRY)
+# Revised: entry re-verified deterministic after first write — output unchanged.
